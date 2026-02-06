@@ -35,7 +35,7 @@ Para compilar e executar este programa, você precisa de:
     arquivo principal que possui o menu interativo e recebe a resposta do usuário
 * conversor.h
     converte os numeros e amazena-os em pilhas
-*pilha.h
+* pilha.h
     possui a struct do tipo pilha e suas operações, como criar, empilhar, desempilhar e verificações 
 
 
@@ -43,4 +43,5 @@ Para compilar e executar este programa, você precisa de:
 
 Felipe Augusto Diniz Borges
 
-Felipe Augusto Diniz Borges
+fellippeauggusto720@gmail.com
+
